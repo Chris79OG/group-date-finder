@@ -1,0 +1,33 @@
+{
+  "name": "group-date-finder",
+  "private": false,
+  "version": "0.1.0",
+  "description": "A tiny WhatsApp-friendly group date finder for families, friends, teams, clubs, and class reunions.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "calendar",
+    "scheduling",
+    "whatsapp",
+    "group-planning",
+    "vite",
+    "react"
+  ],
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5174",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0",
+    "vitest": "^4.0.15"
+  }
+}

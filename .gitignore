@@ -1,0 +1,11 @@
+.vercel
+node_modules
+dist
+.local-logs
+output
+qa-*.png
+.env
+
+.env*.local
+.vercel
+public/media/wendlingaeng-*

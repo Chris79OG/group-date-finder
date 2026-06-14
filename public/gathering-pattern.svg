@@ -1,0 +1,42 @@
+<svg width="1800" height="1200" viewBox="0 0 1800 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1800" height="1200" fill="#F6E8D3"/>
+  <path d="M0 0H1800V1200H0V0Z" fill="url(#grain)" opacity=".18"/>
+  <g opacity=".78">
+    <rect x="1110" y="152" width="440" height="320" rx="42" fill="#FFFBF3" stroke="#D6B88D" stroke-width="5"/>
+    <path d="M1112 238H1548" stroke="#D6B88D" stroke-width="4"/>
+    <circle cx="1193" cy="195" r="18" fill="#2F6F73"/>
+    <circle cx="1286" cy="195" r="18" fill="#BA4E5F"/>
+    <circle cx="1379" cy="195" r="18" fill="#B77B22"/>
+    <g fill="#EBD5B2">
+      <rect x="1160" y="274" width="58" height="42" rx="12"/>
+      <rect x="1240" y="274" width="58" height="42" rx="12"/>
+      <rect x="1320" y="274" width="58" height="42" rx="12"/>
+      <rect x="1400" y="274" width="58" height="42" rx="12"/>
+      <rect x="1160" y="342" width="58" height="42" rx="12"/>
+      <rect x="1240" y="342" width="58" height="42" rx="12"/>
+      <rect x="1320" y="342" width="58" height="42" rx="12"/>
+      <rect x="1400" y="342" width="58" height="42" rx="12"/>
+    </g>
+  </g>
+  <g opacity=".56">
+    <circle cx="320" cy="274" r="116" fill="#FFF8EA" stroke="#CDAA75" stroke-width="8"/>
+    <circle cx="320" cy="274" r="70" fill="#8F5B3E"/>
+    <path d="M423 257C494 246 505 350 426 355" stroke="#FFF8EA" stroke-width="26" stroke-linecap="round"/>
+  </g>
+  <g opacity=".42">
+    <rect x="266" y="772" width="390" height="238" rx="34" fill="#FFFFFF" stroke="#DBBF90" stroke-width="5"/>
+    <path d="M323 835H599M323 895H520M323 955H560" stroke="#B77B22" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g opacity=".34">
+    <circle cx="1448" cy="846" r="126" fill="#FFF8EA" stroke="#CDAA75" stroke-width="8"/>
+    <circle cx="1448" cy="846" r="76" fill="#C27B52"/>
+  </g>
+  <defs>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="4" stitchTiles="stitch"/>
+    </filter>
+    <pattern id="grain" width="220" height="220" patternUnits="userSpaceOnUse">
+      <rect width="220" height="220" filter="url(#noise)" opacity=".34"/>
+    </pattern>
+  </defs>
+</svg>
